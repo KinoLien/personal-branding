@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>完整經歷與專案細節 | Kino - 個人技術顧問</title>
+  <meta name="description" content="Kino 超過 15 年全端架構、技術顧問、新創經歷與開源/Freelancer 專案之詳細履歷紀錄。">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Marked.js CDN 用於 Markdown 渲染 -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              500: '#10b981',
+              600: '#059669',
+              primary: '#0284c7', // Sky-600
+              accent: '#38bdf8',  // Sky-400
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* 自訂 Markdown 排版美化（暗色科技風格） */
+    .markdown-body {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+    .markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4 {
+      color: #f8fafc;
+      font-weight: 700;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.02em;
+    }
+    .markdown-body h1 {
+      font-size: 1.85rem;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 0.5rem;
+      color: #ffffff;
+    }
+    .markdown-body h2 {
+      font-size: 1.45rem;
+      border-bottom: 1px solid #1e293b;
+      padding-bottom: 0.4rem;
+      color: #38bdf8;
+    }
+    .markdown-body h3 {
+      font-size: 1.2rem;
+      color: #7dd3fc;
+    }
+    .markdown-body h4 {
+      font-size: 1.05rem;
+      color: #94a3b8;
+    }
+    .markdown-body p {
+      margin-bottom: 1rem;
+    }
+    .markdown-body ul, .markdown-body ol {
+      margin-bottom: 1.25rem;
+      padding-left: 1.5rem;
+    }
+    .markdown-body ul {
+      list-style-type: disc;
+    }
+    .markdown-body ol {
+      list-style-type: decimal;
+    }
+    .markdown-body li {
+      margin-bottom: 0.35rem;
+    }
+    .markdown-body a {
+      color: #38bdf8;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .markdown-body a:hover {
+      color: #7dd3fc;
+    }
+    .markdown-body blockquote {
+      border-left: 4px solid #0284c7;
+      padding-left: 1rem;
+      color: #94a3b8;
+      font-style: italic;
+      margin: 1rem 0;
+      background: rgba(14, 165, 233, 0.05);
+      border-radius: 0 0.5rem 0.5rem 0;
+      padding: 0.5rem 1rem;
+    }
+    .markdown-body code {
+      background-color: #1e293b;
+      color: #e2e8f0;
+      padding: 0.2rem 0.4rem;
+      border-radius: 0.375rem;
+      font-size: 0.85em;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .markdown-body pre {
+      background-color: #0f172a;
+      border: 1px solid #1e293b;
+      padding: 1rem;
+      border-radius: 0.75rem;
+      overflow-x: auto;
+      margin: 1.25rem 0;
+    }
+    .markdown-body pre code {
+      background-color: transparent;
+      padding: 0;
+      color: #cbd5e1;
+    }
+    .markdown-body table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.875rem;
+      display: block;
+      overflow-x: auto;
+    }
+    .markdown-body th, .markdown-body td {
+      border: 1px solid #334155;
+      padding: 0.65rem 0.9rem;
+      text-align: left;
+    }
+    .markdown-body th {
+      background-color: #1e293b;
+      color: #f1f5f9;
+      font-weight: 600;
+    }
+    .markdown-body tr:nth-child(even) {
+      background-color: rgba(30, 41, 59, 0.4);
+    }
+    .markdown-body hr {
+      border: 0;
+      border-top: 1px solid #334155;
+      margin: 2.5rem 0;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-sky-500 selection:text-white min-h-screen flex flex-col justify-between">
+
+  <!-- 頂部導航 -->
+  <header class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2 text-sm text-slate-300 hover:text-white transition-colors group">
+        <svg class="w-4 h-4 transition-transform group-hover:-translate-x-1 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+        </svg>
+        <span>返回顧問首頁</span>
+      </a>
+      <div class="text-xs md:text-sm font-semibold text-slate-200 flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+        <span>Kino • 詳細經歷與實戰檔案</span>
+      </div>
+      <a href="index.html#contact" class="text-xs bg-sky-500 hover:bg-sky-400 text-white px-3.5 py-1.5 rounded-lg font-medium transition-all shadow-md shadow-sky-500/20">
+        預約諮詢
+      </a>
+    </div>
+  </header>
+
+  <!-- 主內容區 -->
+  <main class="max-w-5xl mx-auto px-6 py-10 w-full flex-1">
+    
+    <!-- 標題與簡介 -->
+    <div class="mb-8">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-400 text-xs font-semibold tracking-wider mb-3">
+        Background & Track Record
+      </div>
+      <h1 class="text-2xl md:text-3xl font-extrabold text-white tracking-tight mb-2">
+        經歷紀錄與專案實戰 (Experience Archives)
+      </h1>
+      <p class="text-sm text-slate-400">
+        點擊下方分頁切換檢視「公司經歷及專案經驗」、「Freelancer 與開源專案」、或「條列精簡版」，了解 15 年技術積累與商業落地實績。
+      </p>
+    </div>
+
+    <!-- Tab 切換按鈕 -->
+    <div class="flex items-center gap-2 p-1.5 bg-slate-900 border border-slate-800 rounded-xl mb-6 w-fit max-w-full overflow-x-auto">
+      <button 
+        id="tab-company"
+        onclick="switchTab('company')"
+        class="px-4 py-2.5 rounded-lg text-xs md:text-sm font-semibold transition-all flex items-center gap-2 whitespace-nowrap bg-sky-500 text-white shadow-md shadow-sky-500/25">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+        </svg>
+        公司經歷及專案經驗
+      </button>
+
+      <button 
+        id="tab-freelancer"
+        onclick="switchTab('freelancer')"
+        class="px-4 py-2.5 rounded-lg text-xs md:text-sm font-semibold transition-all flex items-center gap-2 whitespace-nowrap text-slate-400 hover:text-white hover:bg-slate-800">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+        </svg>
+        Freelancer 專案經驗
+      </button>
+    </div>
+
+    <!-- 檔案來源與快速連結列 -->
+    <div class="flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 bg-slate-900/60 border border-slate-800 rounded-lg text-xs text-slate-400 mb-6">
+      <div class="flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        <span>當前檔案來源：<strong id="file-name" class="text-slate-200 font-mono">data/公司經歷及專案經驗.md</strong></span>
+      </div>
+      <div class="flex items-center gap-3">
+        <a id="raw-link" href="data/公司經歷及專案經驗.md" target="_blank" class="text-sky-400 hover:text-sky-300 underline underline-offset-2">
+          查看原始 Markdown 檔
+        </a>
+      </div>
+    </div>
+
+    <!-- 閱讀器容器 -->
+    <article class="p-6 md:p-10 rounded-2xl bg-slate-900/80 border border-slate-800 shadow-xl relative min-h-[400px]">
+      <!-- 載入中動畫 -->
+      <div id="loading" class="hidden absolute inset-0 bg-slate-900/80 backdrop-blur-sm rounded-2xl flex items-center justify-center z-10">
+        <div class="flex items-center gap-3 text-sky-400 text-sm font-medium">
+          <svg class="animate-spin h-5 w-5 text-sky-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+          </svg>
+          載入檔案中...
+        </div>
+      </div>
+
+      <!-- 渲染後的 HTML 放這裡 -->
+      <div id="content" class="markdown-body"></div>
+    </article>
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="border-t border-slate-900 bg-slate-950 py-8 mt-16">
+    <div class="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+      <div>© 2026 Kino - 個人技術顧問. 保留一切權利。</div>
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="hover:text-slate-300 transition-colors">回首頁</a>
+        <span>•</span>
+        <a href="index.html#services" class="hover:text-slate-300 transition-colors">服務方案</a>
+        <span>•</span>
+        <a href="index.html#contact" class="hover:text-slate-300 transition-colors">預約諮詢</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 邏輯腳本：Tab 切換與 Markdown 載入 -->
+  <script>
+    const files = {
+      company: {
+        title: '公司經歷及專案經驗',
+        path: 'data/公司經歷及專案經驗.md',
+        tabBtn: 'tab-company'
+      },
+      freelancer: {
+        title: 'Freelancer 專案經驗',
+        path: 'data/Freelancer 專案經驗.md',
+        tabBtn: 'tab-freelancer'
+      },
+    };
+
+    let currentTab = 'company';
+
+    // 設定 marked 解析器選項
+    marked.setOptions({
+      gfm: true,
+      breaks: true
+    });
+
+    // 切換頁籤
+    async function switchTab(tabKey) {
+      if (!files[tabKey]) return;
+      currentTab = tabKey;
+
+      // 更新按鈕樣式
+      const tabs = ['company', 'freelancer'];
+      const activeClass = 'bg-sky-500 text-white shadow-md shadow-sky-500/25';
+      const inactiveClass = 'text-slate-400 hover:text-white hover:bg-slate-800';
+
+      tabs.forEach(key => {
+        const btn = document.getElementById(files[key].tabBtn);
+        if (btn) {
+          if (key === tabKey) {
+            btn.className = `px-4 py-2.5 rounded-lg text-xs md:text-sm font-semibold transition-all flex items-center gap-2 whitespace-nowrap ${activeClass}`;
+          } else {
+            btn.className = `px-4 py-2.5 rounded-lg text-xs md:text-sm font-semibold transition-all flex items-center gap-2 whitespace-nowrap ${inactiveClass}`;
+          }
+        }
+      });
+
+      // 更新路徑顯示與 raw 連結
+      document.getElementById('file-name').textContent = files[tabKey].path;
+      document.getElementById('raw-link').href = files[tabKey].path;
+
+      // 更新 URL 參數
+      const url = new URL(window.location);
+      url.searchParams.set('tab', tabKey);
+      window.history.replaceState({}, '', url);
+
+      // 載入並渲染檔案內容
+      await loadMarkdown(files[tabKey].path);
+    }
+
+    // 載入 Markdown
+    async function loadMarkdown(filePath) {
+      const loading = document.getElementById('loading');
+      const content = document.getElementById('content');
+      loading.classList.remove('hidden');
+
+      try {
+        const response = await fetch(encodeURI(filePath));
+        if (!response.ok) {
+          throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        const text = await response.text();
+        content.innerHTML = marked.parse(text);
+      } catch (err) {
+        console.warn('Fetch failed, displaying friendly error message:', err);
+        content.innerHTML = `
+          <div class="p-6 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200">
+            <h3 class="text-base font-bold text-amber-300 mb-2">檔案讀取提醒</h3>
+            <p class="text-sm mb-3">
+              若您是以本地雙擊 <code class="text-amber-200">file://</code> 方式開啟此頁面，瀏覽器的安全性原則（CORS）可能會阻擋跨路徑本機檔案載入。
+            </p>
+            <p class="text-sm mb-4">
+              建議透過簡易本機伺服器瀏覽（例如在專案目錄終端機執行 <code class="bg-amber-950 px-2 py-0.5 rounded text-amber-100">python3 -m http.server</code>，或使用 VS Code Live Server 套件）。
+            </p>
+            <a href="${filePath}" target="_blank" class="inline-flex items-center gap-2 text-sm text-sky-400 hover:text-sky-300 underline">
+              點此直接在新分頁開啟 ${filePath}
+            </a>
+          </div>
+        `;
+      } finally {
+        loading.classList.add('hidden');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    // 初始化：檢查 URL query 參數
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const tabParam = params.get('tab');
+      if (tabParam && files[tabParam]) {
+        switchTab(tabParam);
+      } else {
+        switchTab('company');
+      }
+    });
+  </script>
+</body>
+</html>
